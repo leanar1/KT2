@@ -1,0 +1,60 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 48px;
+    background: #fff;
+  }
+  
+  .logo {
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 28px;
+  }
+  
+  .nav a {
+    font-size: 0.9rem;
+    color: #333;
+    transition: color 0.2s;
+  }
+  
+  .nav a:hover {
+    color: #ff6b9d;
+  }
+  
+  .cta {
+    padding: 8px 18px;
+    background: transparent;
+    border: 1px solid #111;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .cta:hover {
+    background: #111;
+    color: #fff;
+  }
+  
+  @media (max-width: 768px) {
+    .header {
+      padding: 16px 20px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  
+    .nav {
+      display: none;
+    }
+  
+    .cta {
+      font-size: 0.7rem;
+      padding: 6px 12px;
+    }
+  }

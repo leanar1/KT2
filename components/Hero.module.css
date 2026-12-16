@@ -1,0 +1,84 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px 0;
+    background: radial-gradient(
+      ellipse at 50% 75%,
+      #ffb3c6 0%,
+      #ffd6a5 35%,
+      #ffffff 70%
+    );
+    min-height: 90vh;
+    overflow: hidden;
+  }
+  
+  .eyebrow {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: 12px;
+  }
+  
+  .title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  
+  .subtitle {
+    max-width: 520px;
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+  }
+  
+  .cta {
+    padding: 10px 24px;
+    background: transparent;
+    border: 1px solid #111;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .cta:hover {
+    background: #111;
+    color: #fff;
+  }
+  
+  .phoneWrap {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .phone {
+    width: 220px;
+    height: 420px;
+    background: linear-gradient(135deg, #667eea 0%, #ff6b9d 50%, #ffa94d 100%);
+    border-radius: 36px;
+    border: 8px solid #1a1a1a;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    transform: rotate(-8deg);
+  }
+  
+  @media (max-width: 768px) {
+    .title {
+      font-size: 2rem;
+    }
+  
+    .hero {
+      min-height: 70vh;
+    }
+  
+    .phone {
+      width: 160px;
+      height: 300px;
+    }
+  }

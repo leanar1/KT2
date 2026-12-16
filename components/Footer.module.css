@@ -1,0 +1,27 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 48px;
+    background: #111;
+    color: #fff;
+    font-size: 0.85rem;
+  }
+  
+  .links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .links a:hover {
+    color: #ff6b9d;
+  }
+  
+  @media (max-width: 768px) {
+    .footer {
+      flex-direction: column;
+      gap: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+  } 
